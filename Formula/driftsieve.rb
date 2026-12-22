@@ -5,21 +5,21 @@
 class Driftsieve < Formula
   desc "Detect, classify, and risk-score configuration drift across environments"
   homepage "https://github.com/chandanasrividya99/driftsieve"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chandanasrividya99/driftsieve/releases/download/v0.3.0/driftsieve_0.3.0_darwin_amd64.tar.gz"
-      sha256 "a17b4d85b17e27be29f2d8f781595e0b503bfc2fdf7bc70c6206f4ec7a0eaffb"
+      url "https://github.com/chandanasrividya99/driftsieve/releases/download/v0.4.0/driftsieve_0.4.0_darwin_amd64.tar.gz"
+      sha256 "54fdbd3ea65a06507970e3d95e781e7bd2fee10e36d3b2a19b3cdc5b9927c711"
 
       define_method(:install) do
         bin.install "driftsieve"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chandanasrividya99/driftsieve/releases/download/v0.3.0/driftsieve_0.3.0_darwin_arm64.tar.gz"
-      sha256 "b29917015a42bceb9097812120bf15166fdfae0d1064fb1763ae471a641eeaf5"
+      url "https://github.com/chandanasrividya99/driftsieve/releases/download/v0.4.0/driftsieve_0.4.0_darwin_arm64.tar.gz"
+      sha256 "dca2f0333117ea9b4afb831c66aa4e7eb8057a65af2a863b9e7d5860d4690119"
 
       define_method(:install) do
         bin.install "driftsieve"
@@ -29,15 +29,15 @@ class Driftsieve < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chandanasrividya99/driftsieve/releases/download/v0.3.0/driftsieve_0.3.0_linux_amd64.tar.gz"
-      sha256 "eea9d276d2cb4d244c23dd6527bf9a1d5358c39bb03f5f8f37768da7a8d23883"
+      url "https://github.com/chandanasrividya99/driftsieve/releases/download/v0.4.0/driftsieve_0.4.0_linux_amd64.tar.gz"
+      sha256 "65c022f64623479a99d73bf0d437e810d7e4f8b90c1f91f265cc550c070f72ba"
       define_method(:install) do
         bin.install "driftsieve"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chandanasrividya99/driftsieve/releases/download/v0.3.0/driftsieve_0.3.0_linux_arm64.tar.gz"
-      sha256 "d994f486dde08ff35ce4a9374b462dadeb2469269a20be55a692f6b9913f1526"
+      url "https://github.com/chandanasrividya99/driftsieve/releases/download/v0.4.0/driftsieve_0.4.0_linux_arm64.tar.gz"
+      sha256 "c5b90619fc1526c4d93db6bc8d70b2ddd343f8c30f7c4c9efcc91782e129a75e"
       define_method(:install) do
         bin.install "driftsieve"
       end
